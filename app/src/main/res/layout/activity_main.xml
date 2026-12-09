@@ -41,7 +41,7 @@
         android:layout_width="match_parent"
         android:layout_height="52dp"
         android:backgroundTint="#17365D"
-        android:hint="Username"
+        android:hint="Email or Full Name"
         android:inputType="text"
         android:paddingStart="8dp"
         android:paddingEnd="8dp"
@@ -72,5 +72,20 @@
         android:text="LOGIN"
         android:textColor="#FFFFFF"
         android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/registerLink"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="Don't have an account? Register"
+        android:textColor="#17365D"
+        android:textSize="14sp"
+        android:textStyle="bold" />
 
 </LinearLayout>
